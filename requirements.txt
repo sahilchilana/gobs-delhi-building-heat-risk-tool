@@ -1,0 +1,12 @@
+matplotlib
+numpy
+pandas
+pillow
+planetary-computer
+pyarrow
+pyproj
+pystac-client
+rasterio
+scipy
+shapely
+tabulate

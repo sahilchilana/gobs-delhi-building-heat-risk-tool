@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+
+# Generated outputs
+outputs/
+
+# Processed manuscript data are distributed as GitHub Release assets.
+data/*.parquet
+!data/README.md
